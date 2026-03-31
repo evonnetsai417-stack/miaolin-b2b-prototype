@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  /* 苗林品牌色系 — 暖棕金 */
+  --color-primary:       #3D2B1F;   /* 深棕 主色 */
+  --color-primary-light: #5A3E2B;   /* 中棕 hover */
+  --color-primary-dark:  #2C1810;   /* 深棕 pressed */
+  --color-accent:        #C49A2B;   /* 品牌金 */
+  --color-accent-light:  #F0D98B;   /* 淺金 */
+  --color-warm:          #F5EFE6;   /* 米白背景 */
+  --color-warm-dark:     #E8DDD0;   /* 深一點的米 */
+  --color-danger:        #DC2626;
+  --color-success:       #16A34A;
+  --color-stock-low:     #C49A2B;   /* 庫存緊張改用品牌金 */
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  background: #FAF7F2;
+  color: #2C1810;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
